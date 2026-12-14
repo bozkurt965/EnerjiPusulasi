@@ -1,0 +1,294 @@
+Kullanılan Araç: ChatGPT ve Claude
+
+Promptun amacı: Sunum oluşturmak
+
+Prompt metni: # ENERJİPUSULASI
+
+## Yapay Zekâ Destekli Kişiselleştirilmiş Güneş Enerjisi Yatırım Platformu
+
+
+**Proje sloganı:** Her arazi için doğru enerji, her bütçeye uygun yatırım.
+
+
+### 1. Proje fikri nedir?
+
+
+EnerjiPusulası, vatandaşların kendi arazilerinde güneş enerjisi yatırımı yapma potansiyelini öğrenmelerini sağlayan yapay zekâ destekli bir uygulamadır.
+
+
+Kullanıcı uygulamaya girerek harita üzerinden kendi tarlasını veya arazisini seçer. Sistem, seçilen araziyi uydu görüntüleri, coğrafi bilgiler, güneş ışınımı ve meteorolojik veriler kullanarak analiz eder.
+
+
+Daha sonra kullanıcıya:
+
+- Arazisine kurulabilecek yaklaşık güneş enerjisi sistemini,
+
+- Sistemin yıllık ne kadar elektrik üretebileceğini,
+
+- Tahmini kurulum maliyetini,
+
+- Yatırımın geri dönüş süresini,
+
+- Kendi elektrik ihtiyacına göre hangi sistemin uygun olduğunu
+
+
+gösterir.
+
+
+Uygulamanın temel farkı, herkese aynı öneriyi sunmamasıdır. Kullanıcının arazisini, bütçesini ve elektrik tüketimini birlikte değerlendirerek kişiselleştirilmiş yatırım seçenekleri oluşturur.
+
+
+### 2. Hangi problemi çözüyoruz?
+
+
+Bugün güneş enerjisi yatırımı yapmak isteyen bir vatandaşın şu sorulara cevap bulması gerekiyor:
+
+
+- Benim arazim güneş enerjisi için uygun mu?
+
+- Kaç adet güneş paneli kurabilirim?
+
+- Yılda ne kadar elektrik üretebilirim?
+
+- Ne kadar yatırım yapmam gerekir?
+
+- Elektrik ihtiyacımın ne kadarını karşılayabilirim?
+
+- Yatırımım kaç yılda kendisini amorti eder?
+
+- Arazime yasal ve teknik açıdan santral kurabilir miyim?
+
+- Güvenilir kurulum firmasına nasıl ulaşabilirim?
+
+
+EnerjiPusulası bu soruların cevaplarını tek bir platformda birleştirmeyi hedefliyor.
+
+
+### 3. Uygulama nasıl çalışacak?
+
+
+Uygulamanın işleyişi yedi aşamadan oluşuyor:
+
+
+**1. Arazi seçimi:** Kullanıcı harita üzerinden arazisini seçiyor, sınırlarını çiziyor veya ada-parsel bilgilerini giriyor.
+
+
+**2. Uydu analizi:** Sistem arazinin büyüklüğünü, eğimini, yönünü, arazi örtüsünü ve gölgelenme durumunu inceliyor.
+
+
+**3. Güneş potansiyeli analizi:** Güneş ışınımı, sıcaklık ve meteorolojik veriler kullanılarak enerji üretim potansiyeli hesaplanıyor.
+
+
+**4. Kullanıcı bilgileri:** Vatandaş elektrik tüketimini, yatırım bütçesini ve yatırım amacını sisteme giriyor.
+
+
+**5. Yapay zekâ analizi:** Sistem arazi verileriyle kullanıcı bilgilerini birleştirerek kişiselleştirilmiş yatırım senaryoları hazırlıyor.
+
+
+**6. Ekonomik ve yasal değerlendirme:** Tahmini maliyet, yıllık üretim, geri ödeme süresi ve arazi uygunluğu inceleniyor.
+
+
+**7. Kurulum süreci:** Kullanıcı mühendislik incelemesi ve kurulum firmalarından teklif alma sürecini başlatabiliyor.
+
+
+### 4. Yapay zekâ ne yapacak?
+
+
+Projenin teknolojik temelini dört farklı sistem oluşturacak:
+
+
+**Uydu görüntüsü işleme:** Arazinin fiziksel özelliklerini ve kullanılabilir alanını belirleyecek.
+
+
+**Fiziksel enerji hesaplaması:** Güneş ışınımı, panel açısı, sıcaklık ve sistem kayıplarına göre enerji üretimini hesaplayacak.
+
+
+**Makine öğrenmesi:** Gerçek enerji üretim verilerinden öğrenerek tahminlerin doğruluğunu geliştirecek.
+
+
+**Optimizasyon algoritması:** Kullanıcının bütçesine ve enerji ihtiyacına göre en uygun yatırım kapasitesini belirleyecek.
+
+
+Önemli nokta: Yapay zekâ tek başına karar vermeyecek. Fiziksel enerji hesaplamalarıyla birlikte çalışacak ve tahminlerin belirsizliğini gösterecek.
+
+
+### 5. Kullanacağımız veri kaynakları
+
+
+| Kaynak | Kullanım amacı |
+
+|---|---|
+
+| Google Maps / Google Earth | Arazi görüntüleme ve kullanıcı arayüzü |
+
+| TKGM | Parsel ve kadastro bilgileri |
+
+| Copernicus Sentinel-2 | Uydu görüntüleri ve arazi örtüsü |
+
+| Copernicus DEM | Eğim, yükseklik ve arazi yönü |
+
+| PVGIS | Güneş enerjisi üretim hesaplaması |
+
+| GEPA | Türkiye güneş potansiyeli |
+
+| ERA5 | Geçmiş meteorolojik veriler |
+
+| MGM | Meteorolojik ölçümler |
+
+| EPİAŞ | Elektrik üretim ve tüketim bilgileri |
+
+| TEİAŞ ve dağıtım şirketleri | Elektrik şebekesi ve bağlantı koşulları |
+
+
+### 6. Vatandaşa ne sunacağız?
+
+
+Uygulama aynı arazi için üç farklı yatırım senaryosu hazırlayacak:
+
+
+**Ekonomik senaryo:** Kullanıcının belirlediği bütçeye uygun sistem.
+
+
+**Enerji ihtiyacı senaryosu:** Kullanıcının elektrik tüketimini mümkün olduğunca karşılayan sistem.
+
+
+**Arazi potansiyeli senaryosu:** Teknik olarak kullanılabilir alanın enerji üretiminde değerlendirilmesini hedefleyen sistem.
+
+
+Vatandaş bunları üretim, kapasite, maliyet ve ekonomik fayda açısından karşılaştırabilecek.
+
+
+### 7. Projenin diğer uygulamalardan farkı nedir?
+
+
+Türkiye'de GEPA ve REPA gibi güneş ve rüzgâr potansiyel atlasları zaten bulunuyor.
+
+
+Ancak bizim hedefimiz sadece bir bölgenin enerji potansiyelini göstermek değil.
+
+
+EnerjiPusulası:
+
+- Bireysel parsel düzeyinde analiz yapmayı,
+
+- Bir araziye özel üretim hesaplamayı,
+
+- Vatandaşın bütçesini dikkate almayı,
+
+- Elektrik ihtiyacına uygun sistem önermeyi,
+
+- Ekonomik fizibilite hazırlamayı,
+
+- Kurulum sürecini tek platformda birleştirmeyi
+
+
+hedefliyor.
+
+
+Asıl yenilik, mevcut teknolojileri kişiselleştirilmiş yatırım kararına dönüştürmek.
+
+
+### 8. İlk prototip nasıl olacak?
+
+
+Projenin kapsamını genişletmemek için ilk sürümde yalnızca güneş enerjisine odaklanacağız.
+
+
+İlk prototipte:
+
+1. Haritadan arazi seçimi.
+
+2. Arazi sınırı ve alan hesaplama.
+
+3. Uydu görüntüsü analizi.
+
+4. Eğim ve gölgelenme değerlendirmesi.
+
+5. Güneş potansiyeli hesaplama.
+
+6. Yıllık ve aylık elektrik üretimi tahmini.
+
+7. Kullanıcı bütçesi ve elektrik ihtiyacı girişi.
+
+8. Üç farklı yatırım senaryosu.
+
+9. Ön fizibilite raporu.
+
+
+İlerleyen sürümlerde rüzgâr, hidroelektrik, jeotermal ve biyokütle kaynaklarını da sisteme eklemeyi planlıyoruz.
+
+
+### 9. Kullanacağımız yazılımlar
+
+
+- Python: Veri işleme ve yapay zekâ.
+
+- QGIS: Coğrafi analiz.
+
+- GeoPandas: Arazi ve koordinat işlemleri.
+
+- Rasterio: Uydu görüntüsü analizi.
+
+- PostGIS: Coğrafi veri tabanı.
+
+- FastAPI: Backend.
+
+- Leaflet veya MapLibre: İnteraktif harita.
+
+- PVGIS API: Güneş üretim hesabı.
+
+- XGBoost ve Random Forest: Makine öğrenmesi.
+
+
+### 10. Projenin hedef kitlesi
+
+
+- Tarla ve arazi sahipleri.
+
+- Çiftçiler.
+
+- Bireysel yatırımcılar.
+
+- Güneş enerjisi yatırımı yapmak isteyen vatandaşlar.
+
+- Enerji şirketleri.
+
+- Mühendislik ve kurulum firmaları.
+
+- Belediyeler ve yerel yönetimler.
+
+
+### 11. Uzun vadeli hedef
+
+
+EnerjiPusulası'nın hedefi Türkiye genelinde kullanılabilen bir yenilenebilir enerji yatırım platformu oluşturmaktır.
+
+
+Vatandaşların güneş enerjisi yatırımı için farklı firmaları tek tek araştırmak yerine kendi arazilerinin potansiyelini öğrenebilmesi, farklı yatırım seçeneklerini karşılaştırabilmesi ve kurulum sürecine ulaşabilmesi amaçlanmaktadır.
+
+
+İlk aşamada güneş enerjisiyle başlayacak olan sistem, ilerleyen aşamalarda diğer yenilenebilir enerji kaynaklarına da genişletilecektir.
+
+
+### 12. Projenin temel araştırma sorusu
+
+
+"Bir araziye ait coğrafi, meteorolojik ve fiziksel veriler ile kullanıcının bütçe ve elektrik tüketimi bir arada değerlendirilerek yapay zekâ destekli bir sistem aracılığıyla en uygun güneş enerjisi kapasitesi ve yatırım senaryosu ne doğrulukla belirlenebilir?"
+
+
+### 13. Projenin temel vizyonu
+
+
+EnerjiPusulası, yenilenebilir enerji yatırımlarını yalnızca büyük şirketlerin değil, her vatandaşın değerlendirebileceği ve erişebileceği bir imkâna dönüştürmeyi amaçlamaktadır.
+
+
+**Doğru arazi. Doğru yatırım. Daha temiz bir gelecek.**
+
+
+5 slaytlık bir sunum 3 dakikada sunacağım sunumu oluştur.
+
+Alınan çıktının özeti: 5 tane slayt (sunulan slaytlar)
+
+Çıktı nasıl doğrulandı: Çıktıyı, verdiğim metni tekrar gözden geçirerek ve sunumun amacımıza uygun bilgiler verip vermediğine bakarak kontrol ettim.
+
+Kullanılan faz: 3. Faz
